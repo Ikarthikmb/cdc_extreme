@@ -1,0 +1,13 @@
+# Simulation outputs
+**/sim/output/
+**/work/
+
+# VCD waveform files (can be large)
+*.vcd
+
+# Compiled simulation binaries
+*.vvp
+
+# Editor artifacts
+*.swp
+.DS_Store
